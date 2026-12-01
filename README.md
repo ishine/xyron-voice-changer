@@ -9,15 +9,15 @@
 A free, open-source, studio-grade voice changer for Windows with formant-aware pitch shifting,
 37 hand-tuned voices, 33 live controls and zero telemetry. Works with Discord, OBS, games and video calls.
 
-[![Release](https://img.shields.io/github/v/release/Xyronb1/xyron-voice-changer?style=flat-square&color=7c5cff)](https://github.com/Xyronb1/xyron-voice-changer/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Xyronb1/xyron-voice-changer/total?style=flat-square&color=2ee6a8)](https://github.com/Xyronb1/xyron-voice-changer/releases)
+[![Release](https://img.shields.io/github/v/release/Xyronb1/Xyron-Voice-Changer?style=flat-square&color=7c5cff)](https://github.com/Xyronb1/Xyron-Voice-Changer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Xyronb1/Xyron-Voice-Changer/total?style=flat-square&color=2ee6a8)](https://github.com/Xyronb1/Xyron-Voice-Changer/releases)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-4fa3ff?style=flat-square)
 ![Python](https://img.shields.io/badge/python-3.12-ffc857?style=flat-square)
 ![Tests](https://img.shields.io/badge/tests-137%20passing-2ee6a8?style=flat-square)
 [![License: MIT](https://img.shields.io/badge/license-MIT-b57bff?style=flat-square)](LICENSE)
 
-[**🌐 Website & live audio demo**](https://Xyronb1.github.io/xyron-voice-changer/) ·
-[**⬇️ Download**](https://github.com/Xyronb1/xyron-voice-changer/releases/latest) ·
+[**🌐 Website & live audio demo**](https://Xyronb1.github.io/Xyron-Voice-Changer/) ·
+[**⬇️ Download**](https://github.com/Xyronb1/Xyron-Voice-Changer/releases/latest) ·
 [**🚀 Quick start**](#-quick-start) ·
 [**🎭 Presets**](#-voice-presets) ·
 [**❓ FAQ**](#-faq--troubleshooting)
@@ -87,7 +87,7 @@ source contains no networking code at all.
 
 ## 🔊 Hear it
 
-The [project website](https://Xyronb1.github.io/xyron-voice-changer/#demo) has an interactive player with the same
+The [project website](https://Xyronb1.github.io/Xyron-Voice-Changer/#demo) has an interactive player with the same
 sentence rendered through 11 presets by the app's own engine. You can also download the clips directly:
 
 | Original | Natural Female | Deep Male | Trailer Voice | Robot | Demon |
@@ -115,7 +115,7 @@ sentence rendered through 11 presets by the app's own engine. You can also downl
 ### 1 · Install the virtual microphone (one time)
 
 1. Download VB-CABLE from the [official website](https://vb-audio.com/Cable/), or the unmodified
-   `VBCABLE_Driver_Pack.zip` attached to the [latest release](https://github.com/Xyronb1/xyron-voice-changer/releases/latest).
+   `VBCABLE_Driver_Pack.zip` attached to the [latest release](https://github.com/Xyronb1/Xyron-Voice-Changer/releases/latest).
 2. Extract it, right-click **`VBCABLE_Setup_x64.exe` → Run as administrator → Install Driver**.
 3. **Restart your PC.**
 
@@ -127,9 +127,9 @@ sentence rendered through 11 presets by the app's own engine. You can also downl
 
 | File | Description |
 |---|---|
-| [**`Xyron-Voice-Changer-Setup.exe`**](https://github.com/Xyronb1/xyron-voice-changer/releases/latest/download/Xyron-Voice-Changer-Setup.exe) | **Recommended.** One-click installer, no admin rights. Installs for your account with Start menu & desktop shortcuts and an uninstaller (*Settings → Apps*). Starts fast every time. |
-| [`Xyron-Voice-Changer-win64.exe`](https://github.com/Xyronb1/xyron-voice-changer/releases/latest/download/Xyron-Voice-Changer-win64.exe) | Single portable executable. Nothing to install, but it unpacks itself on every launch, so it starts slower. |
-| [`Xyron-Voice-Changer-win64-portable.zip`](https://github.com/Xyronb1/xyron-voice-changer/releases/latest/download/Xyron-Voice-Changer-win64-portable.zip) | Folder build: starts faster and triggers fewer antivirus false positives. Extract and run `Xyron Voice Changer.exe`. |
+| [**`Xyron-Voice-Changer-Setup.exe`**](https://github.com/Xyronb1/Xyron-Voice-Changer/releases/latest/download/Xyron-Voice-Changer-Setup.exe) | **Recommended.** One-click installer, no admin rights. Installs for your account with Start menu & desktop shortcuts and an uninstaller (*Settings → Apps*). Starts fast every time. |
+| [`Xyron-Voice-Changer-win64.exe`](https://github.com/Xyronb1/Xyron-Voice-Changer/releases/latest/download/Xyron-Voice-Changer-win64.exe) | Single portable executable. Nothing to install, but it unpacks itself on every launch, so it starts slower. |
+| [`Xyron-Voice-Changer-win64-portable.zip`](https://github.com/Xyronb1/Xyron-Voice-Changer/releases/latest/download/Xyron-Voice-Changer-win64-portable.zip) | Folder build: starts faster and triggers fewer antivirus false positives. Extract and run `Xyron Voice Changer.exe`. |
 | `SHA256SUMS.txt` | Checksums to verify your download. |
 
 > [!NOTE]
@@ -427,8 +427,8 @@ Xyron_Voice_Changer_onedir.spec   PyInstaller: portable folder build
 Requires [Python 3.12+](https://www.python.org/downloads/) on Windows.
 
 ```powershell
-git clone https://github.com/Xyronb1/xyron-voice-changer.git
-cd xyron-voice-changer
+git clone https://github.com/Xyronb1/Xyron-Voice-Changer.git
+cd Xyron-Voice-Changer
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 
@@ -622,7 +622,7 @@ is discarded after playback.
 
 Bug reports, new presets, translations and pull requests are welcome!
 
-1. [Open an issue](https://github.com/Xyronb1/xyron-voice-changer/issues) describing the bug or idea.
+1. [Open an issue](https://github.com/Xyronb1/Xyron-Voice-Changer/issues) describing the bug or idea.
 2. Fork the repository and create a branch.
 3. Keep changes focused; add or update tests in `tests/`.
 4. Run `python -m pytest`; all tests must pass.
